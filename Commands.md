@@ -1,9 +1,3 @@
----
-date: 2023-12-13
-section: 1
-title: borders
----
-
 # NAME
 
 JankyBorders - A window border system for macOS
