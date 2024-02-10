@@ -1,3 +1,9 @@
+---
+date: 2024-02-10
+section: 1
+title: borders
+---
+
 # NAME
 
 JankyBorders - A window border system for macOS
@@ -27,6 +33,16 @@ the accessibility API, thereby being faster than comparable tools.
 **inactive_color=\<color\>**
 
 > Sets the border color for all windows not in focus.
+
+**background_color=\<color\>**
+
+> Sets the background fill color for all windows (only *0xAARRGGBB*
+> arguments supported).
+
+**blur_radius=\<float\>**
+
+> Sets the blur radius applied to the borders or backgrounds with
+> transparency.
 
 **width=\<float\>**
 
