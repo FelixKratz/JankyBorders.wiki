@@ -1,5 +1,5 @@
 ---
-date: 2024-02-10
+date: 2024-02-20
 section: 1
 title: borders
 ---
@@ -52,6 +52,13 @@ the accessibility API, thereby being faster than comparable tools.
 **hidpi=\<boolean\>**
 
 > If set to *on*, the border will be drawn with retina resolution.
+
+**ax_focus=\<boolean\>**
+
+> If set to *on*, the (slower) accessibility API is used to resolve the
+> focused window. Enabled automatically if the (parent) process has
+> accessibility permissions. Improves compatibility with other tools
+> modifying window properties on a system level (e.g. yabai).
 
 **blacklist=\<application_list\>**
 
