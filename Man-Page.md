@@ -1,5 +1,5 @@
 ---
-date: 2024-02-20
+date: 2024-12-06
 section: 1
 title: borders
 ---
@@ -38,11 +38,6 @@ the accessibility API, thereby being faster than comparable tools.
 
 > Sets the background fill color for all windows (only *0xAARRGGBB*
 > arguments supported).
-
-**blur_radius=\<float\>**
-
-> Sets the blur radius applied to the borders or backgrounds with
-> transparency.
 
 **width=\<float\>**
 
