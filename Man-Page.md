@@ -1,5 +1,5 @@
 ---
-date: 2024-12-06
+date: 2025-09-18
 section: 1
 title: borders
 ---
@@ -86,7 +86,7 @@ configuration command could be issued.
 
 **\<style\>**
 
-> Either *round* or *square*.
+> Either *round*, *square*, or *uniform*.
 
 **\<color\>**
 
